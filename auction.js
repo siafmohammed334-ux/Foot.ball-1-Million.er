@@ -614,6 +614,11 @@ P("أندريه شيفتشينكو","Andriy Shevchenko","UKR","ATT",90),
   P("إسماعيلا سار","Ismaïla Sarr","SEN","ATT",80),
   P("إبراهيم سنجاري","Ibrahim Sangaré","CIV","MID",81),
   P("تيريم موفي","Terem Moffi","NGA","ATT",79),
+  P("ديميتار برباتوف","Dimitar Berbatov","BUL","ATT",88),
+  P("بارك جي سونغ","Park Ji-sung","KOR","MID",86),
+  P("فريدي ليونغبرغ","Freddie Ljungberg","SWE","MID",86),
+  P("أولي غونار سولشاير","Ole Gunnar Solskjaer","NOR","ATT",86),
+  P("دييغو غودين","Diego Godin","URU","DEF",89),
 ];
 const F = window.FM, CFG = window.CFG || {}, R = F.R, $ = F.$, esc = F.esc;
 const base = () => String(CFG.FIREBASE_DB || "").replace(/\/+$/, "");
