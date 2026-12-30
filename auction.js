@@ -659,6 +659,11 @@ P("أندريه شيفتشينكو","Andriy Shevchenko","UKR","ATT",90),
   P("جياني ريفيرا","Gianni Rivera","ITA","MID",92),
   P("فرانك دي بور","Frank de Boer","NED","DEF",88),
   P("رينات داساييف","Rinat Dasayev","URS","GK",89),
+  P("بيتر شيلتون","Peter Shilton","ENG","GK",88),
+  P("أليساندرو كوستاكورتا","Alessandro Costacurta","ITA","DEF",88),
+  P("دونغا","Dunga","BRA","MID",88),
+  P("إيمانويل بيتي","Emmanuel Petit","FRA","MID",87),
+  P("جانلوكا فيالي","Gianluca Vialli","ITA","ATT",89),
 ];
 const F = window.FM, CFG = window.CFG || {}, R = F.R, $ = F.$, esc = F.esc;
 const base = () => String(CFG.FIREBASE_DB || "").replace(/\/+$/, "");
